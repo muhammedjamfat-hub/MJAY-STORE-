@@ -26,7 +26,7 @@ export default function OrderSuccessPage() {
   const [loading, setLoading] = useState(true);
   const [uploadMsg, setUploadMsg] = useState("");
   const [uploading, setUploading] = useState(false);
-  const [whatsappNumber, setWhatsappNumber] = useState("2347041629846");
+  const [whatsappNumber, setWhatsappNumber] = useState("2347033237198");
 
   useEffect(() => {
     import("@/lib/supabase-browser").then(({ supabaseBrowser }) => {
@@ -103,12 +103,12 @@ export default function OrderSuccessPage() {
 
   const waLink = getWhatsAppLink(
     whatsappNumber,
-    `Hello NOVAHAUS 👋 I just placed order ${order.order_number}, please confirm availability and delivery details.`
+    `Hello MJAY STORE 👋 I just placed order ${order.order_number}, please confirm availability and delivery details.`
   );
 
   return (
     <div className="container-nova py-16 max-w-2xl">
-      <h1 className="font-serif text-3xl mb-2">Order Received 🎉</h1>
+      <h1 className="font-serif text-3xl mb-2">Order Received 🎉🎊</h1>
       <p className="text-black/60 mb-8">Thank you, {order.customer_name}. We've received your order.</p>
 
       <div className="bg-nova-cream rounded-sm p-6 mb-8">
